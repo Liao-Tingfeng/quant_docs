@@ -1,0 +1,16 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "sumOpenInterest": "99232.01900000",
+    "sumOpenInterestValue": "6122146791.61302800",
+    "CMCCirculatingSupply": "20039087.00000000",
+    "timestamp": 1781049600000
+  },
+  {
+    "symbol": "BTCUSDT",
+    "sumOpenInterest": "99363.01700000",
+    "sumOpenInterestValue": "6109780512.24892500",
+    "CMCCirculatingSupply": "20039087.00000000",
+    "timestamp": 1781136000000
+  }
+]
